@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+server/dharti.db
+server/dharti.db-shm
+server/dharti.db-wal
+server/uploads/*
+!server/uploads/.gitkeep
+*.log
